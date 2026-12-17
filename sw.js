@@ -1,4 +1,4 @@
-const CACHE='chrono-fm-shell-v03';
+const CACHE='chrono-fm-shell-v04';
 const BASE=new URL('./',self.location.href);
 const ASSETS=['index.html','manifest.webmanifest','icon-192.png','icon-512.png'].map(x=>new URL(x,BASE).href);
 self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(ASSETS.map(url=>new Request(url,{cache:'reload'})));await self.skipWaiting();})()));
